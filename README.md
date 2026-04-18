@@ -2,8 +2,6 @@
 
 > Detecting economic attacks on decentralized exchanges using sequential rule-based analysis.
 
-**Authors:** Lina Djeradi · Benyaa Hayem · Kohil Soundes · Serghini Hadil  
-**Course:** Algorithmic & Data Analysis — 2024/2025
 
 ---
 
