@@ -1,0 +1,38 @@
+{
+  "overall": {
+    "precision": 0.9897,
+    "recall": 0.8348,
+    "f1_score": 0.9057
+  },
+  "confusion_matrix": {
+    "true_positive": 768,
+    "false_positive": 8,
+    "true_negative": 8992,
+    "false_negative": 152
+  },
+  "per_class": {
+    "sandwich": {
+      "precision": 0.9733,
+      "recall": 0.9733,
+      "f1_score": 0.9733,
+      "support": 300
+    },
+    "pump_dump": {
+      "precision": 1.0,
+      "recall": 0.6436,
+      "f1_score": 0.7831,
+      "support": 404
+    },
+    "wash_trade": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1_score": 1.0,
+      "support": 216
+    }
+  },
+  "dataset_info": {
+    "total_transactions": 9920,
+    "total_attacks_real": 920,
+    "total_alerts_raised": 776
+  }
+}
